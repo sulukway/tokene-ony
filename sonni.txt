@@ -1,6 +1,21 @@
 #EXTM3U
+# ============================================================
+# Kadaltv
+# Disclaimer
+# All Content Is Aggregated From Public Internet Sources.
+# We Do Not Host, Store, Or Own Any Media.
+# This File Is For Educational And Informational Use Only.
+# Users Are Responsible For Legal Access.
+# ============================================================
+# License
+# This File Is Released Under The MIT License.
+# Permissions: Use, Copy, Modify, Merge, Publish, Distribute, Sublicense, And Sell.
+# Conditions: Keep Copyright And Permission Notice In All Copies.
+# Limitations: No Warranty And No Liability.
+# Some Content May Also Be Under CC0 1.0
+# ============================================================
 #EXT-X-VERSION:3
 #EXT-X-INDEPENDENT-SEGMENTS
-#EXT-X-STREAM-INF:BANDWIDTH=3401200,AVERAGE-BANDWIDTH=2961200,CODECS="avc1.640028,mp4a.40.2",RESOLUTION=1920x1080,FRAME-RATE=50.000
-hdntl=exp=1797384617~acl=%2f*~id=ddb3650a-99b3-42de-9606-1aa8bab4bf58~data=hdntl~hmac=08af7aef3a5da265b7e654867ac0aaf7906a5853bde7e47736a0e0336652b878/master_3500.m3u8?aka_me_session_id=AAAAAAAAAACp6SFrAAAAAHuxJgkM1Y33CC3Y%2fEKaX4vNr0tBo8PUCFXkbxoBKqf1GNYrXkWwBkorATtxQeGx8lLmhDKJk3G6&aka_media_format_type=hls
+#EXT-X-STREAM-INF:BANDWIDTH=4571600,AVERAGE-BANDWIDTH=3955600,CODECS="avc1.640028,mp4a.40.2",RESOLUTION=1920x1080,FRAME-RATE=25.000
+hdntl=exp=1797476203~acl=%2f*~id=19d9fd5c-f385-4243-bb9d-faf3b9413dff~data=hdntl~hmac=5e00d3098d4c3f618897cd9f78fbac6d38cebf6fbafd806094910de12dfb3f1e/master_3500.m3u8?aka_me_session_id=AAAAAAAAAABrTyNrAAAAADa8YA%2f32tSR4XwrkFuEFFjFsgiqVlgSq%2fe43HE0HTf0BaRv7LItsYvPFKAQFT0a9ZGQoKoLtqTY&aka_media_format_type=hls
 
