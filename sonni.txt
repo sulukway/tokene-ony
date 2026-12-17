@@ -16,6 +16,7 @@
 # ============================================================
 #EXT-X-VERSION:3
 #EXT-X-INDEPENDENT-SEGMENTS
+#EXT-X-STREAM-INF:BANDWIDTH=4571600,AVERAGE-BANDWIDTH=3955600,CODECS="avc1.640028,mp4a.40.2",RESOLUTION=1920x1080,FRAME-RATE=25.000
 hdntl=exp=1797519490~acl=%2f*~id=7a4c76b0-5131-44b4-b5e9-469040312cd0~data=hdntl~hmac=cd0e6c1e1d17142e406a6ffbcf439473022b172578e81931ae23fd9773b12925/master_3500.m3u8?aka_me_session_id=AAAAAAAAAACC+CNrAAAAANDwRwZoVajtw5pfyUpXPIj1xrOSPo367v72Yu1JQualP0rMh5z7fpop4yzvQg7fZNiwijUIVqsK&aka_media_format_type=hls
 
 
